@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Image Gallery</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>My Image Gallery</h1>
+    
+
+    <div class="buttons">
+
+        <button onclick="filterSelection('all')">All</button>
+        <button onclick="filterSelection('personal')">Personal</button>
+        <button onclick="filterSelection('temple')">Temple</button>
+        <button onclick="filterSelection('nature')">Nature</button>
+        <button onclick="filterSelection('beach')">Beach</button>
+
+    </div>
+
+    <div class="gallery">
+
+        <img src="images/photo1.jpg" class="temple" alt="Photo 1" loading="lazy">
+        <img src="images/photo2.jpg" class="temple" alt="Photo 2"loading="lazy">
+        <img src="images/photo3.jpg" class="personal" alt="Photo 3" loading="lazy">
+        <img src="images/photo4.jpg" class="temple" alt="Photo 4" loading="lazy">
+        <img src="images/photo5.jpg" class="nature" alt="Photo 5" loading="lazy">
+        <img src="images/photo6.jpg" class="personal" alt="Photo 6" loading="lazy">
+        <img src="images/photo7.jpg" class="personal" alt="Photo 7" loading="lazy">
+        <img src="images/photo8.jpg" class="beach" alt="Photo 8" loading="lazy">
+        <img src="images/photo9.jpg" class="beach" alt="Photo 9" loading="lazy">
+
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+
+        <span class="close">&times;</span>
+
+        <button class="prev">&#10094;</button>
+
+        <img id="lightbox-img" alt="Lightbox Image">
+
+        <button class="next">&#10095;</button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
